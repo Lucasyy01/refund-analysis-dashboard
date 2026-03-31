@@ -1,0 +1,10 @@
+.chrome-profile/
+.chrome-profile-check*/
+.chrome-profile-logcheck*/
+.chrome-profile-rendercheck*/
+.chrome-profile-verify/
+.edge-profile-check*/
+edge-dom.txt
+edge-err.txt
+prototype-runner/render-check.png
+
